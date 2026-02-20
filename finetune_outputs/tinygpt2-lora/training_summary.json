@@ -1,0 +1,10 @@
+{
+  "base_model": "sshleifer/tiny-gpt2",
+  "train_file": "finetune/data/sample_train.jsonl",
+  "epochs": 1.0,
+  "batch_size": 1,
+  "learning_rate": 0.0002,
+  "train_runtime_sec": 1.3524,
+  "train_loss": 10.640814463297525,
+  "global_steps": null
+}
